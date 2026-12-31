@@ -1,0 +1,115 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 17px;
+  margin-bottom: 16px;
+}
+
+.toolbar h1 {
+  flex: 1 1 200px;
+  font-size: 1.125rem;
+}
+
+.toolbar :global(.button),
+.range {
+  min-height: 42px;
+  font-size: 0.9375rem;
+}
+
+.toolbar :global(.button) {
+  padding: 0 10px;
+  font-weight: 400;
+}
+
+.toolbar .icon {
+  width: 38px;
+  padding: 0;
+}
+
+.icon[aria-busy='true'] svg {
+  animation: turn 1s linear infinite;
+}
+
+@keyframes turn {
+  to {
+    rotate: 360deg;
+  }
+}
+
+.more {
+  anchor-name: --more;
+}
+
+/* The menu opens below its button. Older browsers can't place it there and use the first line. */
+.menu {
+  inset: 130px 40px auto auto;
+  inset: anchor(bottom) anchor(right) auto auto;
+  position-anchor: --more;
+  min-width: 180px;
+  margin: 6px 0 0;
+  padding: 6px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(15 27 67 / 14%);
+}
+
+.menu button {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 5px;
+}
+
+.menu button:hover {
+  background: var(--page);
+}
+
+.range {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: var(--navy);
+  background: var(--card);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+}
+
+.range svg {
+  position: absolute;
+  pointer-events: none;
+}
+
+.range svg:first-child {
+  left: 6px;
+}
+
+.range svg:last-child {
+  right: 7px;
+}
+
+.range select {
+  height: 40px;
+  padding: 0 34px 0 42px;
+  font-weight: 600;
+  background: linear-gradient(currentColor, currentColor) 31px center / 1px 32px no-repeat;
+  border: 0;
+  border-radius: 3px;
+  appearance: none;
+}
+
+@media (max-width: 720px) {
+  .toolbar h1 {
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon[aria-busy='true'] svg {
+    animation: none;
+  }
+}

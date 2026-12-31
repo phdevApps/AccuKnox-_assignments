@@ -1,0 +1,92 @@
+:root {
+  --navy: #15157d;
+  --navy-dark: #0f1b43;
+  --page: #f1f4f9;
+  --card: #ffffff;
+  --card-soft: #fcfcfd;
+  --line: #e5e7eb;
+  --line-strong: #d9d9d9;
+  --text: #0b0b0f;
+  --text-soft: #5b6472;
+  --danger: #ba1512;
+
+  color: var(--text);
+  background: var(--page);
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 100%;
+  line-height: 1.5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+select,
+input[type='checkbox'] {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+/* The white buttons with a grey border */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 36px;
+  padding: 0 14px;
+  color: var(--text-soft);
+  font-weight: 500;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 6px;
+}
+
+.button:hover:not(:disabled) {
+  color: var(--navy);
+  border-color: currentColor;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Read by screen readers, but not visible */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

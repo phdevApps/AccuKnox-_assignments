@@ -1,0 +1,102 @@
+.legend {
+  display: grid;
+  gap: 5px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.legend span {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+/* On a narrow card the space in the middle shrinks first, then the ring. The labels wrap last. */
+.donut {
+  --space: clamp(16px, 40% - 113px, 90px);
+
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--space);
+  min-height: 0;
+}
+
+.donut .legend {
+  flex: none;
+  max-width: calc(100% - 90px - var(--space));
+}
+
+.ring {
+  flex: 0 1 170px;
+  min-width: 90px;
+}
+
+.ring text {
+  font-size: 12px;
+  text-anchor: middle;
+}
+
+.ring .total {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.bar p {
+  margin: 16px 0 6px;
+  font-size: 0.8125rem;
+}
+
+.bar strong {
+  margin-right: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.track {
+  display: flex;
+  height: 16px;
+  margin-bottom: 12px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+/* A very small part stays visible. */
+.track span {
+  min-width: 3px;
+}
+
+.bar .legend {
+  grid-template-columns: 1fr 1fr;
+  gap: 11px 12px;
+  padding-left: 20px;
+  font-size: 0.8125rem;
+}
+
+.bar .legend li {
+  gap: 4px;
+}
+
+.text {
+  flex: 1;
+  margin: 12px 0 0;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.empty {
+  display: grid;
+  flex: 1;
+  gap: 6px;
+  place-content: center;
+  justify-items: center;
+}

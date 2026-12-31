@@ -1,0 +1,124 @@
+{
+  "title": "CNAPP Dashboard",
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tab": "CSPM",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "type": "donut",
+          "total": 2,
+          "segments": [
+            { "label": "Connected", "value": 2, "color": "#557aff" },
+            { "label": "Not Connected", "value": 2, "color": "#e5ebff" }
+          ]
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "type": "donut",
+          "total": 9659,
+          "segments": [
+            { "label": "Failed", "value": 1689, "color": "#ba1512" },
+            { "label": "Warning", "value": 681, "color": "#fad835" },
+            { "label": "Not available", "value": 36, "color": "#cbd1df" },
+            { "label": "Passed", "value": 7253, "color": "#1da65d" }
+          ]
+        },
+        {
+          "id": "compliance-frameworks",
+          "name": "Compliance by Framework",
+          "type": "text",
+          "text": "CIS AWS Foundations: 82% passed.\nPCI DSS: 76% passed.\nSOC 2: 91% passed.",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "tab": "CWPP",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "type": "empty"
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "type": "empty"
+        },
+        {
+          "id": "runtime-policies",
+          "name": "Runtime Policies",
+          "type": "text",
+          "text": "14 policies are active and 3 are waiting for approval.",
+          "visible": false
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "tab": "Image",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "type": "bar",
+          "total": 1470,
+          "unit": "Total Vulnerabilities",
+          "segments": [
+            { "label": "Critical", "value": 9, "color": "#6e130a" },
+            { "label": "High", "value": 150, "color": "#ca2b1d" },
+            { "label": "Medium", "value": 775, "color": "#ee9134" },
+            { "label": "Low", "value": 502, "color": "#f4c645" },
+            { "label": "Negligible", "value": 34, "color": "#aaaaaa" }
+          ]
+        },
+        {
+          "id": "image-security-issues",
+          "name": "Image Security Issues",
+          "type": "bar",
+          "total": 2,
+          "unit": "Total Images",
+          "segments": [
+            { "label": "Critical", "value": 2, "color": "#6e130a" },
+            { "label": "High", "value": 2, "color": "#ca2b1d" },
+            { "label": "Medium", "value": 2, "color": "#ee9134" },
+            { "label": "Low", "value": 1, "color": "#f4c645" },
+            { "label": "Negligible", "value": 1, "color": "#aaaaaa" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tickets",
+      "name": "Tickets",
+      "tab": "Ticket",
+      "widgets": [
+        {
+          "id": "tickets-by-status",
+          "name": "Tickets by Status",
+          "type": "donut",
+          "total": 48,
+          "segments": [
+            { "label": "Open", "value": 12, "color": "#ba1512" },
+            { "label": "In progress", "value": 9, "color": "#fad835" },
+            { "label": "Closed", "value": 27, "color": "#1da65d" }
+          ]
+        },
+        {
+          "id": "ticket-response-time",
+          "name": "Response Time",
+          "type": "text",
+          "text": "New tickets get a first answer after 3 hours on average."
+        }
+      ]
+    }
+  ]
+}
