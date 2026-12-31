@@ -2,6 +2,8 @@
 
 A dashboard page that is built from a JSON file. Widgets can be added, removed, created and searched.
 
+**Live site:** https://accuknox.phdev.pro/
+
 Built with React, TypeScript, Redux Toolkit and Vite. The charts are plain SVG and CSS.
 
 ## Run it locally
